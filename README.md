@@ -2,7 +2,7 @@
 
 Emails every new lead within a day, then follows up on day 2, 5 and 10 until they reply. The moment someone replies, their follow-ups stop and you get an email so you can take over.
 
-![The Lead Follow-up System running in n8n](assets/preview.gif)
+![The Lead Follow-up System running in n8n](assets/demo.gif)
 
 Most leads are lost because nobody followed up. This workflow does the following up for you, every morning, from your own Gmail.
 

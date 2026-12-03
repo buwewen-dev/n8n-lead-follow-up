@@ -10,7 +10,7 @@ Most leads are lost because nobody followed up. This workflow does the following
 - Tested end to end with real emails
 - Setup takes about 10 minutes
 
-**[Download the workflow (lead-follow-up.json)](lead-follow-up.json)** · [Watch the preview video](assets/preview.mp4)
+**[Download the workflow (lead-follow-up.json)](lead-follow-up.json)**
 
 ## What it does
 
